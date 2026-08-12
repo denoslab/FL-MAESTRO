@@ -1,5 +1,7 @@
 # FL-MAESTRO
 
+**Accepted at IEEE GLOBECOM 2026.**
+
 Multi-agent orchestration of coupled federated learning decisions.
 
 FL-MAESTRO uses three tool-grounded LLM specialist agents to jointly orchestrate
@@ -16,8 +18,8 @@ ResourceAgent reads predicted mid-round battery failures out of the FL state and
 proactively excludes clients that would otherwise waste energy by dropping out
 partway through training.
 
-This repository contains the simulation code, the agent layer, all baselines,
-and the experiment harness.
+This repository contains the simulation code, the agent layer, the baselines we
+designed, and the experiment harness.
 
 ## Requirements
 
