@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Datasets (CIFAR-10 is downloaded on first run)
+data/
+
+# Experiment output
+results/
+figures/
+
+# Secrets
+.api_keys.json
+.env
+
+# Logs
+*.log
+nohup.out
+slurm_logs/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
