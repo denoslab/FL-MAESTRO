@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: FL-MAESTRO
+abstract: >-
+  Multi-agent orchestration of coupled federated learning decisions —
+  communication topology, per-client resource allocation, and aggregation
+  weighting — via three tool-grounded LLM specialist agents and a
+  non-LLM feasibility validator.
+type: software
+license: MIT
+repository-code: "https://github.com/denoslab/FL-MAESTRO"
+authors:
+  - family-names: Wu
+    given-names: Jiajun
+    affiliation: University of Calgary
+  - family-names: Wang
+    given-names: Zirui
+    affiliation: University of Calgary
+  - family-names: Zhou
+    given-names: Jiayu
+    affiliation: University of Michigan
+  - family-names: Ye
+    given-names: Qiang
+    affiliation: University of Calgary
+  - family-names: Drew
+    given-names: Steve
+    affiliation: University of Calgary
+preferred-citation:
+  type: conference-paper
+  title: "FL-MAESTRO: Multi-Agent LLM Orchestration for Resource-Constrained Federated Learning"
+  year: 2026
+  collection-title: "IEEE Global Communications Conference (GLOBECOM)"
+  collection-type: proceedings
+  authors:
+    - family-names: Wu
+      given-names: Jiajun
+      affiliation: University of Calgary
+    - family-names: Wang
+      given-names: Zirui
+      affiliation: University of Calgary
+    - family-names: Zhou
+      given-names: Jiayu
+      affiliation: University of Michigan
+    - family-names: Ye
+      given-names: Qiang
+      affiliation: University of Calgary
+    - family-names: Drew
+      given-names: Steve
+      affiliation: University of Calgary

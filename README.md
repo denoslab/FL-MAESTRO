@@ -276,6 +276,19 @@ Result files are not included in this repository — regenerate them with
 python -m pytest tests/ -q
 ```
 
+## Citation
+
+```bibtex
+@inproceedings{wu2026flmaestro,
+  title     = {{FL-MAESTRO}: Multi-Agent {LLM} Orchestration for
+               Resource-Constrained Federated Learning},
+  author    = {Wu, Jiajun and Wang, Zirui and Zhou, Jiayu and
+               Ye, Qiang and Drew, Steve},
+  booktitle = {IEEE Global Communications Conference (GLOBECOM)},
+  year      = {2026},
+}
+```
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
